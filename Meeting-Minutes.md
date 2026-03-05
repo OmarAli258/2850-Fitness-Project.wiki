@@ -1,8 +1,8 @@
 # Meeting Minutes
 
-## Week 1 Meeting
+## Meeting 1
 
-Date: [Insert Date]
+Date: 23/02/2026
 
 Attendees:
 - Omar
@@ -12,12 +12,58 @@ Attendees:
 - Safyan
 
 ### Discussion
-- Reviewed project requirements.
+- Reviewed the project requirements.
 - Assigned initial team roles.
-- Started with Week 1 Tasks (User Requirements, Wireframes, Database Diagram)
+- Began working on Week 1 tasks (User Requirements, Wireframes, Database Diagram).
 
 ### Actions
-- Omar: Come up with Personas and create GitHub Repository
-- Ben: Come up with User Stories
-- Justin: Create wireframes
-- Ibrahim + Safyan: Design database diagram
+- Omar: Create Personas and set up the GitHub repository.
+- Ben: Prepare User Stories.
+- Justin: Design wireframes.
+- Ibrahim & Safyan: Design the database diagram.
+
+---
+
+## Meeting 2 – Product Owner Meeting
+
+Date: 26/02/2026
+
+Attendees:
+- Omar
+- Ben
+- Justin
+- Ibrahim
+- Safyan
+- Product Owner
+
+### Discussion
+- Met with the product owner to clarify the project requirements.
+- Presented our initial ideas for the system structure and main features.
+- Discussed how the web application should support activity tracking, statistics, and race recording.
+- Asked questions to confirm our understanding of the project goals.
+
+### Outcome
+- The product owner confirmed that our planned approach and system structure were appropriate.
+- The team scheduled a follow-up meeting to review progress.
+
+---
+
+## Meeting 3
+
+Date: 05/03/2026
+
+Attendees:
+- Omar
+- Justin
+- Safyan
+
+### Discussion
+- Reviewed progress from the first meeting and checked the status of assigned tasks.
+- Set up the GitHub repository structure, including the README, Wiki, and project board.
+- Discussed the layout and structure of the web application.
+- Looked at existing fitness web applications for design inspiration.
+
+### Outcome
+- Agreed on the initial structure of the web application pages.
+- GitHub documentation and project management tools were set up.
+- Set a date to begin development.
