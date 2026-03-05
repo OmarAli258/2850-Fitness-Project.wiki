@@ -14,15 +14,12 @@ The system supports:
 
 The application is designed to support both casual users who want to maintain a healthy lifestyle and competitive users training for events.
 
-## Technologies
-tbc
-
-## Documentation
-Project documentation can be found int he following sections:
-* Personas
-* Job Stories
-* User Stories
+## Project Documentation
+Detailed documentation for the project is organised in the following pages:
+* User Requirements
 * Wireframes
 * Database Design
 * Testing Plan
 * Meeting Minutes
+
+Each section documents different aspects of the system development process.
