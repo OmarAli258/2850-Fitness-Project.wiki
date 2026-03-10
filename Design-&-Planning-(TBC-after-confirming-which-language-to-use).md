@@ -47,7 +47,7 @@ Key responsibilities include:
 - Generating statistics
 - Handling race information
 
-The backend is implemented using ___ 
+The backend is implemented using Kotlin 
 
 ---
 
