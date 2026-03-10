@@ -10,6 +10,8 @@ This section describes the intended users of the system and the functionality re
 
 ### Persona 3 - 
 
+## Job Stories
+
 
 ## User Stories
 
@@ -17,4 +19,3 @@ As a user,
 I want to ..,
 So that ..
 
-## Job Stories
