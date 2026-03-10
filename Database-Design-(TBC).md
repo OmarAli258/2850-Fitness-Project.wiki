@@ -2,7 +2,7 @@
 
 The application uses a relational database to store user and activity data. The database structure is designed to support user accounts, activity tracking, planned workouts, and race information.
 
-
+![alt](https://github.com/OmarAli258/2850-Fitness-Project/blob/main/Wiki_resources/Database_diagram.png)
 
 ---
 
