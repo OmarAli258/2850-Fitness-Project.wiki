@@ -68,7 +68,9 @@ Attendees:
 - GitHub documentation and project management tools were set up.
 - Set a date to begin development.
 
----
+
+***
+
 ## Meeting 4
 
 Date: 10/3/2026
