@@ -12,6 +12,9 @@ This section describes the intended users of the system and the functionality re
 
 ## Job Stories
 
+When [situation],
+I want to [motivation],
+so that [expected outcome].
 
 ## User Stories
 
