@@ -17,4 +17,4 @@ As a user,
 I want to ..,
 So that ..
 
-## User Stories
+## Job Stories
