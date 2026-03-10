@@ -16,10 +16,11 @@ The application is designed to support both casual users who want to maintain a 
 
 ## Project Documentation
 Detailed documentation for the project is organised in the following pages:
-* [User Requirements](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design-(TBC))
-* [Wireframes]( )
+* [User Requirements](https://github.com/OmarAli258/2850-Fitness-Project/wiki/User-Requirements-(Personas,-User-stories))
+* [Wireframes](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Wireframes)
 * [Database Design](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design-(TBC))
-* [Testing Plan]( )
-* [Meeting Minutes]( )
+* [System Design](https://github.com/OmarAli258/2850-Fitness-Project/wiki/System-Design-(TBC-after-confirming-which-language-to-use))
+* [Testing Plan](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Testing-Plan)
+* [Meeting Minutes](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Meeting-Minutes)
 
 Each section documents different aspects of the system development process.
