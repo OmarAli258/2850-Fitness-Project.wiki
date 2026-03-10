@@ -21,6 +21,7 @@ Detailed documentation for the project is organised in the following pages:
 * [User Requirements](https://github.com/OmarAli258/2850-Fitness-Project/wiki/User-Requirements-(Personas,-User-stories,-Job-stories))
 * [Wireframes](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Wireframes)
 * [Design & Planning](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-&-Planning-(TBC-after-confirming-which-language-to-use))
+* [Design Decisions](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design-(TBC))
 * [Database Design](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design-(TBC))
 * [Class Diagram](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Class-Diagram)
 * [Testing Plan](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Testing-Plan)
