@@ -18,7 +18,7 @@ The application is designed to support both casual users who want to maintain a 
 Detailed documentation for the project is organised in the following pages:
 * User Requirements
 * Wireframes
-* Database Design
+* Database Design[Database](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design-(TBC))
 * Testing Plan
 * Meeting Minutes
 
