@@ -5,7 +5,7 @@ University of Leeds
 This documentation represents the current planning stage of the project and will be updated throughout development.
 
 ## Project Overview
-This project develops a web application that helps users track and monitor their physicalc exercise.
+This project develops a web application that helps users track and monitor their physical exercise.
 
 The system supports:
 - Logging physical activities (running, cycling, gym etc.)
