@@ -67,3 +67,27 @@ Attendees:
 - Agreed on the initial structure of the web application pages.
 - GitHub documentation and project management tools were set up.
 - Set a date to begin development.
+
+--
+## Meeting 4
+
+Date: 10/3/2026
+
+Attendees:
+- Omar
+- Ben
+- Justin
+- Ibrahim
+- Safyan
+
+### Discussion
+- Discussed the implementation approach using Ktor for the backend.
+- Reviewed updates made to the GitHub Wiki documentation.
+- Explored and tested some frameworks and tools for the project.
+- Discussed the overall project structure and development workflow.
+
+### Outcome
+- Agreed to proceed with the Ktor implementation for the web application.
+- Wiki documentation has been updated with the latest planning information.
+- Initial frameworks and tools were set up for development.
+- Planned to begin active development of features in the following week.
