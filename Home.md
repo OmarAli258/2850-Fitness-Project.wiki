@@ -19,10 +19,10 @@ The application is designed to support both casual users who want to maintain a 
 ## Project Documentation
 Detailed documentation for the project is organised in the following pages:
 * [User Requirements](https://github.com/OmarAli258/2850-Fitness-Project/wiki/User-Requirements-(Personas,-User-stories,-Job-stories))
-* [Wireframes](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Wireframes)
+* [Wireframes](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Wireframes-v1)
 * [Design & Planning](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-&-Planning-(TBC-after-confirming-which-language-to-use))
-* [Design Decisions](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-Decisions)
-* [Database Design](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design-(TBC))
+* [Design Decisions](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-Decisions-(do-changes-so-aligns-with-after-development-product))
+* [Database Design](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design)
 * [Class Diagram](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Class-Diagram)
 * [Testing Plan](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Testing-Plan)
 * [Meeting Minutes](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Meeting-Minutes)
