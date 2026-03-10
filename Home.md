@@ -1,7 +1,6 @@
 # Fitness Training Web App
 
 COMP2850 Software Engineering Project
-
 University of Leeds
 
 This documentation represents the current planning stage of the project and will be updated throughout development.
