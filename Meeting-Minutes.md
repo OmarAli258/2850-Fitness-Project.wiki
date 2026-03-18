@@ -79,7 +79,6 @@ Attendees:
 - Omar
 - Ben
 - Justin
-- Ibrahim
 - Safyan
 
 ### Discussion
@@ -93,3 +92,28 @@ Attendees:
 - Wiki documentation has been updated with the latest planning information.
 - Initial frameworks and tools were set up for development.
 - Planned to begin active development of features in the following week.
+
+***
+
+## Meeting 5
+
+Date: 17/03/2026
+
+Attendees:
+- Omar
+- Justin
+- Ibrahim
+- Safyan
+
+### Discussion
+- Began development of the web application.
+- Decided to switch from Kotlin (Ktor) to Python (Flask) for the backend.
+- Discussed reasons for the change, focusing on simplicity and familiarity.
+- Confirmed project structure and workflow using GitHub.
+- Assigned tasks for each team member based on features.
+
+### Outcome
+- Agreed to use Flask as the backend framework for development.
+- Each team member started working on their assigned tasks.
+- Development is carried out using separate feature branches.
+- Changes will be committed to individual branches and merged into the main branch via pull requests.
