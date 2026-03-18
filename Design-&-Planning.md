@@ -47,9 +47,7 @@ Key responsibilities include:
 - Generating statistics
 - Handling race information
 
-The backend is implemented using Kotlin with the Ktor framework, which provides the server and routing functionality for the web application.
-
----
+The backend is implemented using Python with the Flask framework, which provides the server and routing functionality for the web application.
 
 ## Database
 
