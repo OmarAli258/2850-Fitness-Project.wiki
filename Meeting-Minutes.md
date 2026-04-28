@@ -117,3 +117,27 @@ Attendees:
 - Each team member started working on their assigned tasks.
 - Development is carried out using separate feature branches.
 - Changes will be committed to individual branches and merged into the main branch via pull requests.
+
+***
+
+## Meeting 6
+
+Date: 28/04/2026
+
+Attendees:
+- Omar
+- Justin
+
+### Discussion
+- Continued development and integration of the web application.
+- Merged Omar’s dashboard and homepage UI with Justin’s authentication and activity logging features.
+- Resolved Git merge conflicts between branches, particularly in `app.py` and shared files.
+- Updated the project so the homepage and dashboard use Flask templates instead of plain HTML.
+- Tested the login, sign-up, dashboard, homepage, and activity routes after merging.
+- Identified remaining improvements, including database persistence, real dashboard statistics, UI consistency, and improved activity pages.
+
+### Outcome
+- Successfully merged the main working features into the `main` branch.
+- Confirmed that login, sign-up, homepage, dashboard, and activities are working.
+- Agreed that the next focus will be improving UI consistency and connecting dashboard statistics to real activity data.
+- Noted that database storage still needs to be implemented or considered as a future improvement.
