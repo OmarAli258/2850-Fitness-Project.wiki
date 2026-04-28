@@ -139,8 +139,42 @@ so that I can optimise my results.
 
 ## Link to System Features
 
-These personas and stories directly informed the design of the system, particularly:
-- Activity logging  
-- Activity history tracking  
-- Dashboard statistics  
-- Future features such as training plans and performance analysis  
+These personas and stories directly informed the design of the system. Each feature was developed to address specific user needs:
+
+### Core Features
+
+- **Activity Logging**  
+  Allows users to record workouts quickly and easily.  
+  → Supports Layla (simple tracking), Noah (progress tracking), and Keith (detailed data input)
+
+- **Activity History Tracking**  
+  Enables users to view past workouts and monitor consistency.  
+  → Supports Layla (motivation), Noah (progress monitoring), and Keith (performance review)
+
+- **Dashboard Statistics**  
+  Displays key metrics such as total workouts, duration, and distance.  
+  → Supports Noah (improvement tracking) and Keith (performance analysis)
+
+### Usability & Design
+
+- **Simple and Clean Interface**  
+  Ensures the system is easy to use for beginners.  
+  → Supports Layla, who needs an understandable and non-overwhelming interface
+
+- **Fast and Efficient Workflow**  
+  Minimises steps required to log and view activities.  
+  → Supports Noah, who values speed and efficiency
+
+### Future Features
+
+- **Training Plans**  
+  Provides structured workout guidance.  
+  → Supports Layla (guidance) and Noah (learning proper techniques)
+
+- **Performance Analysis & Insights**  
+  Offers deeper analysis of workout data.  
+  → Supports Keith, who requires advanced tracking and optimisation
+
+- **Social / Coaching Features**  
+  Allows users to connect with friends or coaches.  
+  → Supports Layla (motivation) and Noah (guidance)
