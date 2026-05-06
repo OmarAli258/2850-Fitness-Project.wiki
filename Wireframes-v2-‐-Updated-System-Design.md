@@ -7,9 +7,9 @@ The updated wireframes reflect the current application features, including authe
 ### Pages Included
 
 - Home Page — Logged Out
+- Home Page — Logged In
 - Sign Up Page
 - Login Page
-- Home Page — Logged In
 - Activities Page
 - Log Activity Page
 - Exercise Plans Page
