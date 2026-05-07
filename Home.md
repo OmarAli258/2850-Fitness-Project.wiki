@@ -42,7 +42,7 @@ Detailed documentation for the project is organised in the following Wiki pages:
 - [Wireframes V1](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Wireframes-v1)
 - [Wireframes V2](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Wireframes-v2-%E2%80%90-Updated-System-Design)
 - [Design & Planning](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-&-Planning)
-- [Design Decisions](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-Decisions-(do-changes-so-aligns-with-after-development-product))
+- [Design Decisions](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Design-Decisions)
 - [Database Design](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Database-Design)
 - [Class Diagram](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Class-Diagram)
 - [Testing Plan](https://github.com/OmarAli258/2850-Fitness-Project/wiki/Testing-Plan)
