@@ -1,5 +1,7 @@
 ## Wireframes V2
 
+Full Wireframes V2 folder: [Wireframes V2](https://drive.google.com/drive/folders/1KGAERXNfBvKXyrxXkRaGPt-E1XbBCBwL?usp=sharing)
+
 Wireframes V2 were created after the main development stage to provide a more accurate representation of the current FitTrack interface. Unlike the initial wireframes, these updated designs show the page layout, key buttons, form fields, navigation links, and user interactions across the system.
 
 The updated wireframes reflect the current application features, including authentication, activity logging, dashboard statistics, exercise plans, community feed, GPX upload support, and race tracking. They also show how the design developed as new features were added and the user experience became more refined.
