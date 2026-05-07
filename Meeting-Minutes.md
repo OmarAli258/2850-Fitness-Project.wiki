@@ -127,6 +127,8 @@ Date: 28/04/2026
 Attendees:
 - Omar
 - Justin
+- Safyan
+- Ibrahim
 
 ### Discussion
 - Continued development and integration of the web application.
@@ -141,3 +143,29 @@ Attendees:
 - Confirmed that login, sign-up, homepage, dashboard, and activities are working.
 - Agreed that the next focus will be improving UI consistency and connecting dashboard statistics to real activity data.
 - Noted that database storage still needs to be implemented or considered as a future improvement.
+
+## Meeting 7
+
+Date: 07/05/2026
+
+Attendees:
+- Omar
+- Justin
+- Safyan
+- Ibrahim
+
+### Discussion
+- Carried out final testing across the main pages before submission.
+- Tested sign-up, login, logout, dashboard, activities, exercise plans, community feed, and race tracker functionality.
+- Checked that user authentication works correctly, including password hashing and session handling.
+- Reviewed database connection and confirmed that the application connects to the PostgreSQL database using the `.env` file.
+- Fixed and reviewed minor last-minute issues, including route errors, missing dependencies, and Git tracking problems with generated files.
+- Updated GitHub documentation, including the README, Wiki pages, personas, wireframes, class diagram, system design, and design decisions.
+- Reviewed Wireframes V2 to ensure they reflect the current application features and user interactions.
+- Checked GitHub structure, pull requests, commits, and repository organisation before submission.
+
+### Outcome
+- Confirmed that the main application features are working and ready for final review.
+- Updated the GitHub Wiki so the documentation better matches the final developed system.
+- Confirmed that generated files such as `.env`, database files, and cache files should not be committed.
+- Agreed to focus on final checks, small UI fixes, and ensuring the repository is clean before submission.
