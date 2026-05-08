@@ -1,8 +1,8 @@
 ## Class Diagram
 
-The class diagram below shows the main data entities used in the final FitTrack system and how they relate to each other.
+The class diagram below shows the main parts of the final FitTrack system and how they connect to each other.
 
-Although the application is implemented using Flask routes, functions, templates, and PostgreSQL database tables rather than formal Python classes, the diagram represents the main system entities, their attributes, methods, and responsibilities at a design level.
+Although the project is built using Flask routes, templates, functions, and PostgreSQL tables rather than formal Python classes, this diagram helps show the main data objects in the system and what each one is responsible for.
 
 <img width="900" alt="FitTrack Class Diagram" src="https://github.com/user-attachments/assets/2d8ff115-d331-4ad7-b870-a36690ed230f" />
 
@@ -12,47 +12,47 @@ Although the application is implemented using Flask routes, functions, templates
 
 ### User
 
-The `User` class represents a registered user of the system. Each user has a unique ID, name, email, and hashed password. Users can register, log in, log out, and be found by their user ID.
+The `User` class represents someone who has registered for FitTrack. Each user has an ID, name, email, and hashed password.
 
-This class is central to the system because activities, exercise plans, races, and friendships are all linked back to a specific user.
+The user is the main part of the system because activities, exercise plans, races, and friendships all belong to a specific user.
 
 ### Activity
 
-The `Activity` class represents a workout logged by a user. This includes details such as activity type, date, duration, distance, notes, visibility, GPX route data, and an optional plan ID.
+The `Activity` class represents a workout that a user logs. This can include the activity type, date, duration, distance, notes, visibility, GPX route data, and an optional link to a plan.
 
-Activities are linked to users through `user_id`, meaning each activity belongs to a specific user. Activities can also be linked to an exercise plan through `plan_id`.
+Activities are connected to users through `user_id`, so each user can only access their own activity records. Activities can also be linked to an exercise plan through `plan_id`.
 
-The `visibility` attribute controls whether an activity is private or public. Public activities can appear in the Community Feed, while private activities remain hidden.
+The `visibility` field controls whether the activity is private or public. Public activities can appear in the Community Feed, while private activities stay hidden.
 
 ### ExercisePlan
 
-The `ExercisePlan` class represents a structured training plan created by a user. It includes details such as plan name, exercise type, frequency, session time, target distance, notes, and status.
+The `ExercisePlan` class represents a structured training plan created by a user. It includes details such as the plan name, exercise type, frequency, session time, target distance, notes, and status.
 
-This class was added after development progressed because the final system supports structured training rather than only individual activity logging. One exercise plan can be linked to multiple activities.
+This was added because the final system supports users who want to plan their training, not just record completed workouts. One exercise plan can be linked to several activities.
 
 ### Race
 
-The `Race` class represents race tracker information. It includes details such as sport, location, date, race length, finish time, personal best status, and ranking.
+The `Race` class represents races that a user wants to track. It includes the sport, location, date, race length, finish time, personal best status, and ranking.
 
-Each race is linked to a user through `user_id`. The system separates upcoming races from past races and can calculate personal bests and rankings based on race results.
+Races are linked to users through `user_id`. The system can separate upcoming races from past races and also record results for completed races.
 
 ### CommunityFeed
 
-The `CommunityFeed` class represents the feed feature. It does not necessarily store separate feed posts; instead, it displays activities that have been marked as public.
+The `CommunityFeed` class represents the social feed feature. The feed does not need to store separate posts because it mainly displays activities that users have marked as public.
 
-The feed can show public activities from everyone or filter activities based on friends. This supports the social and motivational side of the application.
+This allows users to see public activities from everyone or filter the feed to show activities from friends only.
 
 ### Friendship
 
-The `Friendship` class represents connections between users. It stores the relationship between a user and another user through `user_id` and `friend_id`.
+The `Friendship` class represents connections between users. It links one user to another user using `user_id` and `friend_id`.
 
-This supports the friend search and friends-only filtering shown in the Community Feed.
+This supports the friend search feature and allows the Community Feed to show friends-only activity posts.
 
 ### Database
 
-The `Database` class represents the PostgreSQL database layer used by the system. It handles the database connection and table setup through functions such as `get_connection()` and `setup_database()`.
+The `Database` class represents the PostgreSQL database layer. It is included to show that the system stores and retrieves data through the backend database functions.
 
-The database is shown as a supporting layer rather than a direct entity relationship. The main class relationships show how the application data is linked, while the database layer represents where this data is stored and retrieved through the backend data files.
+It is shown as a supporting layer rather than a normal data object. This is because the actual app uses database functions such as `get_connection()` and `setup_database()` rather than a formal database class.
 
 ---
 
@@ -60,17 +60,17 @@ The database is shown as a supporting layer rather than a direct entity relation
 
 - A `User` can have many `Activity` records.
 - A `User` can create many `ExercisePlan` records.
-- A `User` can have many `Race` records.
+- A `User` can record many `Race` records.
 - A `User` can have many `Friendship` records.
 - Each `Activity`, `ExercisePlan`, `Race`, and `Friendship` belongs to a specific user through `user_id`.
 - An `ExercisePlan` can be linked to many `Activity` records.
-- The `CommunityFeed` displays `Activity` records where visibility is set to public.
-- `Friendship` connects users together and allows the feed to filter between friends-only activities and everyone’s public activities.
+- The `CommunityFeed` displays activities that are marked as public.
+- `Friendship` connects users together and allows the feed to show friends-only activities.
 
 ---
 
 ## Design Update After Development
 
-The class diagram was updated after development to reflect the final FitTrack system. The original design focused mainly on users, activities, statistics, and races. The final version also includes exercise plans, public/private activity visibility, GPX route support, community feed filtering, friend relationships, race ranking, and personal best tracking.
+This class diagram was updated after development so that it matches the final version of FitTrack. The earlier design focused mainly on users, activities, statistics, and races. As the project developed, more features were added, including exercise plans, public/private activity visibility, GPX route support, community feed filtering, friendships, race ranking, and personal best tracking.
 
-This updated structure better reflects the final application because FitTrack developed from a basic activity tracker into a broader fitness platform with planning, social sharing, route support, and race tracking features.
+Overall, the updated diagram shows how FitTrack developed from a basic activity tracker into a more complete fitness platform with planning, social sharing, route support, and race tracking.
