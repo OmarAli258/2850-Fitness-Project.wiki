@@ -20,6 +20,7 @@ The system currently supports:
 - Dashboard statistics and visual summaries
 - Exercise plans for structured training
 - Community feed for public activity sharing
+- Friend search and friends-only feed filtering
 - GPX upload support for route-based activities
 - Race tracker for upcoming and completed races
 - Personal best and race result recording
