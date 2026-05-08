@@ -11,7 +11,7 @@ This section describes the intended users of the system and the functionality re
 <img width="1337" height="751" alt="justin" src="https://github.com/user-attachments/assets/82ccee25-5c8a-4694-85fd-0ebba91f1143" />
 
 **Summary:**  
-Justin is a 50-year-old recovering alcoholic who is picking up exercise to build healthier habits and improve his wellbeing. He is interested in trying more outdoor activities such as hiking and swimming, while also considering weightlifting. He mainly needs a simple way to discover activities, log workouts, and stay motivated without being overwhelmed.
+Justin is a 50-year-old user who is trying to build healthier habits after a difficult period in his life. He is interested in trying more outdoor activities such as hiking and swimming, while also considering weightlifting. He mainly needs a simple way to discover activities, log workouts, and stay motivated without being overwhelmed.
 
 **Goals:**
 - Discover new activities and exercises  
@@ -304,8 +304,12 @@ These personas and stories directly informed the design of the system. Each feat
   → Supports Layla with structure, Sofia with yoga progress, and Keith with advanced training organisation.
 
 - **Community Feed**  
-  Displays public activities shared by users.  
+  Displays public activities shared by users, while keeping private activities hidden.  
   → Supports Justin and Noah with motivation, and Sofia with social progress sharing.
+
+- **Friend Search and Feed Filtering**  
+  Allows users to search for other users, view friends, and filter the community feed between friends-only activities and everyone’s public activities.  
+  → Supports Justin, Sofia, and Noah by making the feed more personal, social, and motivational.
 
 - **Race Tracker**  
   Allows users to record upcoming races, past races, finish times, and personal bests.  
